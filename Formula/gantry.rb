@@ -7,7 +7,7 @@ class Gantry < Formula
   desc "Agent instructions, permissions and hooks for Claude Code, Codex and Pi"
   homepage "https://github.com/vishalapte/gantry"
   license "MIT"
-  head "git@github.com:vishalapte/gantry.git", branch: "main"
+  head "ssh://git@github.com/vishalapte/gantry.git", branch: "main", using: :git
 
   depends_on "python@3.14"
 
