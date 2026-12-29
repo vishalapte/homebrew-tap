@@ -15,23 +15,23 @@ class Wicket < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-darwin-arm64.tar.gz"
-      sha256 "948717e7a7db19fae368dc1b20fbe8efeb3b10f7ad2dfe59059519635f26ad3c"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.32.0/wicket-darwin-arm64.tar.gz"
+      sha256 "78f24f345fd24db71be4173ac0435b23fead81c4dedf682fd117993a2ccae75b"
     end
     on_intel do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-darwin-arm64.tar.gz"
-      sha256 "948717e7a7db19fae368dc1b20fbe8efeb3b10f7ad2dfe59059519635f26ad3c"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.32.0/wicket-darwin-arm64.tar.gz"
+      sha256 "78f24f345fd24db71be4173ac0435b23fead81c4dedf682fd117993a2ccae75b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-linux-arm64.tar.gz"
-      sha256 "abce2677a4e2b7f43540c40dad312ad530ae661f2b7618a206cd5236177e11a3"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.32.0/wicket-linux-arm64.tar.gz"
+      sha256 "145a09426f9fa185268052b0ea1f525c4ce9e84a36b9610f37e1ac0f8dc059d7"
     end
     on_intel do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-linux-amd64.tar.gz"
-      sha256 "8caea7d01b6923d0718140cbe1aa40a57e696067ccd77a514ded891221ffff3f"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.32.0/wicket-linux-amd64.tar.gz"
+      sha256 "19e2bb85640778769ee5deac42c05e52c6401aa93e92ca22ed285a9826965009"
     end
   end
 
