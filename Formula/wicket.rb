@@ -15,23 +15,23 @@ class Wicket < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.30.0/wicket-darwin-arm64.tar.gz"
-      sha256 "d6715ab8e913230619c8166ba0a8fd56477e799e28057fdcc1e4887204456a91"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-darwin-arm64.tar.gz"
+      sha256 "948717e7a7db19fae368dc1b20fbe8efeb3b10f7ad2dfe59059519635f26ad3c"
     end
     on_intel do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.30.0/wicket-darwin-arm64.tar.gz"
-      sha256 "d6715ab8e913230619c8166ba0a8fd56477e799e28057fdcc1e4887204456a91"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-darwin-arm64.tar.gz"
+      sha256 "948717e7a7db19fae368dc1b20fbe8efeb3b10f7ad2dfe59059519635f26ad3c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.30.0/wicket-linux-arm64.tar.gz"
-      sha256 "abe213ba145020b70af7d31c87746224f3ee8aa8a080f6fac56e3a3a6fec6e2f"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-linux-arm64.tar.gz"
+      sha256 "abce2677a4e2b7f43540c40dad312ad530ae661f2b7618a206cd5236177e11a3"
     end
     on_intel do
-      url "https://github.com/vishalapte/wicket/releases/download/v0.30.0/wicket-linux-amd64.tar.gz"
-      sha256 "a782294671f9f86d960eeb1e65145f9ebdea63a1863b62a853559457df7e55c5"
+      url "https://github.com/vishalapte/wicket/releases/download/v0.31.0/wicket-linux-amd64.tar.gz"
+      sha256 "8caea7d01b6923d0718140cbe1aa40a57e696067ccd77a514ded891221ffff3f"
     end
   end
 
@@ -42,7 +42,7 @@ class Wicket < Formula
 
   def caveats
     <<~EOS
-      Set an account up (its folders, app password, store and cron jobs):
+      Set an account up (its folders, app password, mail folder and cron jobs):
         wicket init <your address> --provider <gmail|fastmail> --apply
     EOS
   end
